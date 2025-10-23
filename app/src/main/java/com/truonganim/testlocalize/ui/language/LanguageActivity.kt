@@ -1,8 +1,8 @@
 package com.truonganim.testlocalize.ui.language
 
+import android.app.Activity
 import android.os.Bundle
 import android.widget.Toast
-import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
@@ -17,13 +17,14 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import com.truonganim.testlocalize.R
+import com.truonganim.testlocalize.ui.base.BaseActivity
 import com.truonganim.testlocalize.ui.theme.TestLocalizeTheme
 import com.truonganim.testlocalize.utils.LocaleHelper
 
-class LanguageActivity : ComponentActivity() {
-    
+class LanguageActivity : BaseActivity() {
+
     private val viewModel: LanguageViewModel by viewModels()
-    
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -37,8 +38,9 @@ class LanguageActivity : ComponentActivity() {
                             getString(R.string.language_saved),
                             Toast.LENGTH_SHORT
                         ).show()
-                        // Recreate activity to apply new language
-                        recreate()
+                        // Set result and finish to notify MainActivity
+                        setResult(Activity.RESULT_OK)
+                        finish()
                     }
                 )
             }
