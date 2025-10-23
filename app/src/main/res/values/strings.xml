@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Test Localize</string>
+
+    <!-- Main Screen -->
+    <string name="hello_message">Hello %1$s!</string>
+
+    <!-- Language Selection Screen -->
+    <string name="language_title">Select Language</string>
+    <string name="language_english">English</string>
+    <string name="language_vietnamese">Vietnamese</string>
+    <string name="save_button">Save</string>
+    <string name="language_saved">Language changed successfully</string>
+</resources>

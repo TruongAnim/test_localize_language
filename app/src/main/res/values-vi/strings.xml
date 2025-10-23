@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Test Localize</string>
+    
+    <!-- Main Screen -->
+    <string name="hello_message">Xin chào %1$s!</string>
+    
+    <!-- Language Selection Screen -->
+    <string name="language_title">Chọn Ngôn Ngữ</string>
+    <string name="language_english">Tiếng Anh</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+    <string name="save_button">Lưu</string>
+    <string name="language_saved">Đã thay đổi ngôn ngữ thành công</string>
+</resources>
+
